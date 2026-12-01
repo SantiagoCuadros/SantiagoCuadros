@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Santiago Cuadros Montilla 👋</h1>
+<h1 align="center">Hola, soy Santiago Cuadros Montilla </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F8EF1&center=true&vCenter=true&width=640&lines=Ingeniero+de+Sistemas+y+Computaci%C3%B3n;Desarrollador+Python+Jr;Odoo+ERP+%C2%B7+implementaci%C3%B3n+y+migraci%C3%B3n;Redes+y+ciberseguridad" alt="Ingeniero de Sistemas · Desarrollador Python Jr · Odoo ERP · Redes y ciberseguridad" />
