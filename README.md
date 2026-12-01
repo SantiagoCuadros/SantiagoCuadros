@@ -12,15 +12,15 @@
 
 ---
 
-### 🧑‍💻 Sobre mí
+###  Sobre mí
 
-- 🎓 Ingeniero de Sistemas y Computación de la **Universidad Tecnológica de Pereira** (2026).
-- 🏢 Trabajé medio tiempo en **Cloud Lion Group**, donde también hice mi práctica empresarial: migré el ERP de **Odoo 18 a Odoo 19** en Odoo.sh y escribí scripts en **Python** para corregir datos de la migración.
-- 🔐 En la parte de ciberseguridad, configuré la VPN corporativa en **NordLayer** para 15 a 20 usuarios en Colombia, India y Canadá, con políticas de control de acceso.
-- 📚 Me estoy formando en **IA y ciencia de datos** en Dev Senior Code.
-- 🎯 Busco mi primer cargo como ingeniero junior en desarrollo Python, Odoo, redes o ciberseguridad.
+-  Ingeniero de Sistemas y Computación de la **Universidad Tecnológica de Pereira** (2026).
+-  Trabajé medio tiempo en **Cloud Lion Group**, donde también hice mi práctica empresarial: migré el ERP de **Odoo 18 a Odoo 19** en Odoo.sh y escribí scripts en **Python** para corregir datos de la migración.
+-  En la parte de ciberseguridad, configuré la VPN corporativa en **NordLayer** para 15 a 20 usuarios en Colombia, India y Canadá, con políticas de control de acceso.
+-  Me estoy formando en **IA y ciencia de datos** en Dev Senior Code.
+-  Busco mi primer cargo como ingeniero junior en desarrollo Python, Odoo, redes o ciberseguridad.
 
-### 🛠️ Tecnologías
+###  Tecnologías
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/VPN-NordLayer-4687FF?style=for-the-badge" alt="NordLayer VPN" />
 </p>
 
-### 📌 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
@@ -45,11 +45,11 @@
 | [GestionDeUsuarios](https://github.com/SantiagoCuadros/GestionDeUsuarios) | App de consola para registrar, validar y eliminar usuarios, con persistencia en archivo y manejo de errores | Python |
 | [TiendaDeVideojuegos](https://github.com/SantiagoCuadros/TiendaDeVideojuegos) | Inventario y ventas de una tienda de videojuegos por consola | Python |
 
-### 🏅 Certificaciones
+###  Certificaciones
 
 - **Python Junior Developer Professional Certificate** — CertiProf (2026)
 
-### 🌐 Idiomas
+###  Idiomas
 
 Español (nativo) · Inglés (B1)
 
